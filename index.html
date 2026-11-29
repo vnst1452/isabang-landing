@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>포장이사 무료 비교견적 | 이사일 정하셨다면 방문견적 받아보세요</title>
+<meta name="description" content="이사방이 선별한 우수지점 2곳의 무료 방문견적을 비교해 보세요. 이사일이 확정된 분만 신청할 수 있습니다.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<!-- [교체 1] 당근 픽셀(전환추적코드)을 여기에 붙여넣으세요. 당근비즈니스 > 전환 추적 관리에서 발급 -->
+
+<style>
+:root{--navy:#0f2540;--cyan:#1ba6cf;--plum:#4b2a7b;--cta:#ffd23f;--ink:#16202c;--muted:#566474;--paper:#f6f7f9;--line:#dde2e8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--ink);background:#dfe4ea;line-height:1.65;font-size:16px;word-break:keep-all}
+.page{max-width:520px;margin:0 auto;background:var(--paper);padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+img{display:block;width:100%;height:100%;object-fit:cover}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+
+/* hero: photo first, headline sits on the photo */
+.hero{position:relative;background:var(--navy);color:#fff}
+.hero .photo{height:min(78vw,400px)}
+.hero .photo::after{content:"";position:absolute;left:0;right:0;top:0;height:min(78vw,400px);background:linear-gradient(180deg,rgba(15,37,64,.15) 0%,rgba(15,37,64,.55) 55%,var(--navy) 100%)}
+.hero .copy{position:relative;margin-top:calc(-1 * min(44vw,220px));padding:0 24px 28px}
+.hero h1{font-size:clamp(28px,8.4vw,38px);line-height:1.25;font-weight:900;letter-spacing:-.03em}
+.hero .sub{margin-top:14px;color:#c9d6e6;font-size:16px}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;background:var(--cta);color:var(--navy);font-weight:900;font-size:18px;padding:17px 20px;border-radius:8px;border:0;cursor:pointer}
+.btn:active{transform:scale(.99)}
+.hero .btn{margin-top:24px}
+.hero .fine{margin-top:10px;font-size:13px;color:#9fb3cc;text-align:center}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);background:var(--cyan);color:var(--navy);text-align:center;font-weight:700;font-size:14px;line-height:1.4}
+.facts div{padding:13px 6px}
+.facts div+div{border-left:1px solid rgba(15,37,64,.25)}
+
+section{padding:44px 24px}
+h2{font-size:23px;line-height:1.38;font-weight:900;letter-spacing:-.02em}
+.lead{margin-top:8px;color:var(--muted);font-size:15px}
+
+/* concerns: plain list, no cards */
+.concerns{margin-top:18px;list-style:none}
+.concerns li{padding:16px 0;border-top:1px solid var(--line)}
+.concerns li:last-child{border-bottom:1px solid var(--line)}
+.concerns b{display:block;font-size:16.5px;line-height:1.45}
+.concerns span{display:block;margin-top:3px;font-size:14.5px;color:var(--muted)}
+
+/* trust */
+.trust{background:#fff}
+.checks{margin-top:18px;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 10px}
+.checks li{position:relative;padding-left:26px;font-weight:700;font-size:14.5px;line-height:1.45}
+.checks li::before{content:"";position:absolute;left:3px;top:.3em;width:7px;height:12px;border:solid var(--cyan);border-width:0 3px 3px 0;transform:rotate(40deg)}
+.badges{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
+.badges img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain}
+.badges span{display:block;margin-top:6px;font-size:12px;color:var(--muted);line-height:1.35}
+.src{margin-top:16px;font-size:12px;color:var(--muted)}
+
+/* gallery */
+.work{background:var(--navy);color:#fff}
+.work .lead{color:#b4c3d6}
+.gal{margin-top:20px;display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:150px 190px;gap:6px}
+.gal figure{position:relative;overflow:hidden}
+.gal .tall{grid-row:1/3}
+figcaption{position:absolute;left:0;bottom:0;right:0;padding:22px 10px 8px;font-size:12.5px;font-weight:500;background:linear-gradient(0deg,rgba(10,20,35,.8),transparent)}
+.done{margin-top:6px;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.done figure{position:relative;overflow:hidden;aspect-ratio:1/1}
+.done .wide{grid-column:1/3;aspect-ratio:4/3}
+
+/* steps */
+.steps{margin-top:22px;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 22px 50px}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--plum);color:#fff;font-weight:900;display:grid;place-items:center}
+.steps li::after{content:"";position:absolute;left:16px;top:38px;bottom:4px;width:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps strong{display:block;font-size:16px}
+.steps span{font-size:14.5px;color:var(--muted)}
+
+.alt{background:#fff}
+details{border-bottom:1px solid var(--line)}
+.faq{margin-top:14px}
+summary{list-style:none;cursor:pointer;padding:16px 28px 16px 0;font-weight:700;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:24px;font-weight:400;color:var(--plum)}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 0 16px;font-size:15px;color:var(--muted)}
+
+/* apply */
+.notice{margin-top:20px;border:2px solid var(--navy);border-radius:6px;overflow:hidden;background:#fff}
+.notice .head{background:var(--navy);color:#fff;font-weight:700;font-size:14.5px;padding:9px 16px}
+.notice ul{list-style:none;padding:14px 16px 16px;display:grid;gap:8px;font-size:14.5px}
+.notice li{padding-left:18px;position:relative}
+.notice li::before{content:"";position:absolute;left:2px;top:.65em;width:7px;height:7px;background:var(--cyan)}
+.form-slot{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;min-height:280px}
+.form-slot iframe{width:100%;border:0;display:block}
+.slot-note{font-size:14px;color:var(--muted);text-align:center;padding:90px 16px}
+.assure{margin-top:14px;font-size:14px;color:var(--muted);text-align:center}
+
+footer{background:var(--navy);color:#9fb3cc;padding:28px 24px;font-size:12.5px;line-height:1.75}
+footer p+p{margin-top:12px}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(246,247,249,.97);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s ease}
+.sticky.on{transform:none}
+.sticky .btn{max-width:488px;margin:0 auto;padding:14px 20px;font-size:17px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticky{transition:none}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <div class="photo"><img src="images/hero.jpg" alt="이사방 직원이 거실 소파를 보호 포장하는 모습" fetchpriority="high"></div>
+    <div class="copy">
+      <h1>이사일 정하셨나요?<br>착한 비교견적,<br>무료 방문견적으로 받아보세요</h1>
+      <p class="sub">이사방이 선별한 우수지점 2곳의 무료 방문견적을 비교해 보세요.</p>
+      <a class="btn" id="heroCta" href="#apply">무료 비교견적 신청하기</a>
+      <p class="fine">이사일이 확정된 분만 신청할 수 있어요</p>
+    </div>
+  </header>
+  <div class="facts">
+    <div>방문견적<br>무료</div>
+    <div>업체 연락은<br>2곳만</div>
+    <div>계약<br>강요 없음</div>
+  </div>
+
+  <main>
+    <section>
+      <h2>이사 전에 이런 점이 걱정되시죠?</h2>
+      <ul class="concerns">
+        <li><b>전화로는 정확한 비용을 알기 어려워요</b><span>짐의 양과 현장 상황을 직접 확인하는 무료 방문견적으로 비용을 안내해 드립니다.</span></li>
+        <li><b>여러 업체의 연락이 오면 피곤해요</b><span>지역별 우수지점 2곳만 비교하니 연락 부담을 줄일 수 있어요.</span></li>
+        <li><b>이사 당일에 추가요금이 나올까 걱정돼요</b><span>안내받은 견적과 다른 요금이 걱정되신다면, 방문견적에서 미리 확인하세요.</span></li>
+        <li><b>파손이나 분실이 생기면 어쩌죠?</b><span>업체 과실로 분쟁이 생기면 이사 완료 후 7일 이내에 고객과 합의해 해결방안을 마련합니다.</span></li>
+      </ul>
+    </section>
+
+    <section class="trust">
+      <h2>왜 소비자만족도 1위인가요?</h2>
+      <ul class="checks">
+        <li>ISO 서비스 품질인증</li>
+        <li>1:1 맞춤 상담</li>
+        <li>월 10만명 이상 방문</li>
+        <li>우수업체 2곳 무료견적</li>
+        <li>믿을 수 있는 업체 연계</li>
+        <li>확실한 사후 처리</li>
+      </ul>
+      <ul class="badges">
+        <li><img src="images/badge-iso.jpg" alt="IQNet ISO 인증 마크" loading="lazy"><span>한국품질재단</span></li>
+        <li><img src="images/badge-kcsa.jpg" alt="KCSA 2023 소비자 만족도 1위 인증 마크" loading="lazy"><span>KCSA</span></li>
+        <li><img src="images/badge-ksci.jpg" alt="2015 한국소비자만족지수 1위 인증 마크" loading="lazy"><span>한경비즈니스</span></li>
+        <li><img src="images/badge-premium.jpg" alt="2017 프리미엄 브랜드 대상 인증 마크" loading="lazy"><span>한경비즈니스</span></li>
+      </ul>
+      <p class="src">위 내용은 광고주(이사방) 제공 자료입니다.</p>
+    </section>
+
+    <section class="work">
+      <h2>실제 이사 현장은 이렇습니다</h2>
+      <p class="lead">이사방 작업 현장 사진입니다.</p>
+      <div class="gal">
+        <figure class="tall"><img src="images/work-1.jpg" alt="보호 커버를 씌운 장롱을 옮기는 모습" loading="lazy"><figcaption>가구 보호 커버 작업</figcaption></figure>
+        <figure><img src="images/work-2.jpg" alt="바닥에 보양 매트를 깔아둔 집안" loading="lazy"><figcaption>바닥 보양 작업</figcaption></figure>
+        <figure><img src="images/work-3.jpg" alt="냉장고 문을 분리해 옮기는 모습" loading="lazy"><figcaption>대형 가전 이동</figcaption></figure>
+      </div>
+      <div class="done">
+        <figure class="wide"><img src="images/done-1.jpg" alt="이사 후 정돈된 거실" loading="lazy"><figcaption>작업 후 정돈된 거실</figcaption></figure>
+        <figure><img src="images/done-2.jpg" alt="이사 후 정리된 주방" loading="lazy"><figcaption>정리된 주방</figcaption></figure>
+        <figure><img src="images/done-3.jpg" alt="이사 후 정리된 침실" loading="lazy"><figcaption>정리된 침실</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>신청부터 비교까지 이렇게 진행돼요</h2>
+      <ol class="steps">
+        <li><strong>신청서 작성</strong><span>이사일과 출발지, 도착지를 입력합니다. 30초면 끝나요.</span></li>
+        <li><strong>상담 전화</strong><span>신청 후 전화로 상담 연락이 갑니다.</span></li>
+        <li><strong>무료 방문견적</strong><span>짐과 현장을 직접 확인하고 견적을 안내받습니다.</span></li>
+        <li><strong>2곳 비교 후 선택</strong><span>가격과 서비스를 비교해 마음에 드는 업체를 고르세요.</span></li>
+      </ol>
+    </section>
+
+    <section class="alt">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq">
+        <details><summary>방문견적은 비용이 드나요?</summary><p>방문견적은 무료입니다. 견적을 받아본 뒤 선택하시면 되고, 계약을 강요하지 않습니다.</p></details>
+        <details><summary>방문견적이 꼭 필요한가요?</summary><p>짐의 부피와 가구·가전 상태, 사다리차 이용 가능 여부, 골목 진입로를 직접 확인해야 정확한 견적을 낼 수 있습니다. 당일 추가 비용 분쟁을 줄이는 데도 도움이 돼요.</p></details>
+        <details><summary>보관이사는 비용이 얼마나 드나요?</summary><p>상·하차를 2번 하는 방식이라 당일이사보다 비용이 2배 안팎 높고, 보관료는 별도입니다. 그래서 미리 비교해 보시길 권해요.</p></details>
+        <details><summary>원룸이나 용달 이사도 신청할 수 있나요?</summary><p>이 신청은 포장이사(가정이사) 상담용입니다. 원룸·용달 이사는 상담이 어렵습니다.</p></details>
+      </div>
+    </section>
+
+    <section id="apply">
+      <h2>무료 비교견적 신청</h2>
+      <p class="lead">30초면 끝나요. 신청 후 전화로 상담 연락이 갑니다.</p>
+      <div class="notice">
+        <div class="head">신청 전 꼭 확인해 주세요</div>
+        <ul>
+          <li>이사일이 확정된 분만 상담할 수 있어요. 이사 희망일은 오늘 기준 60일 이내여야 합니다.</li>
+          <li>포장이사(가정이사) 상담입니다. 원룸·용달 이사는 어려워요.</li>
+          <li>이사 가능 지역인지 확인해 주세요.</li>
+          <li>상담 전화를 꼭 받아주세요.</li>
+          <li>신청자 본인이 직접 입력해 주세요.</li>
+        </ul>
+      </div>
+
+      <div class="form-slot" id="formSlot">
+        <iframe src='https://dbsense.kr/js/form/iframe.php?width=800&cid=u3s6ie1yt8&sid=u3s6&form=my2form40b&c1=10&c2=10&c3=10&c4=10&ver=1&autoHeight=487&btn=무료 비교견적 신청하기' width='100%' height='487px' frameborder='0' title='무료 비교견적 신청 폼'></iframe>
+      </div>
+      <p class="assure">방문견적은 무료이며 계약을 강요하지 않습니다.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>이 페이지는 이사 비교견적 서비스를 안내하는 광고 페이지입니다. 입력하신 상담 신청 정보는 서비스 제공 업체에 전달됩니다.</p>
+    <!-- [교체 3] 광고주 하단 정보는 광고주 랜딩의 최신 문구와 대조해 확인하세요. -->
+    <p>(주)이사방앤일호차 | 대표이사 박창국 | 사업자등록번호 139-81-37366<br>
+    사업장 소재지 인천광역시 연수구 인천타워대로 323, A동 812호 (송도동, 송도센트로드)<br>
+    개인정보관리책임자 이성국 | 통신판매신고번호 제 2026-인천연수구-1769호<br>
+    화물자동차운송주선사업허가증번호 제 연수-3-203호</p>
+    <p>(주)이사방앤일호차는 이사 및 청소서비스에 대한 단순 중개 플랫폼으로 마켓 플레이스만 제공하며, 계약 내용 및 관련 책임은 서비스 제공 운송사업자 또는 입점회원사와 계약 당사자(고객) 간에 있습니다. 제휴업체를 통해 제공되는 서비스 비용은 당일 현장 상황에 따라 변경될 수 있습니다.</p>
+  </footer>
+
+  <div class="sticky" id="sticky"><a class="btn" href="#apply">무료 비교견적 신청하기</a></div>
+</div>
+
+<script>
+(function(){
+  var bar=document.getElementById('sticky'),hero=document.getElementById('heroCta'),apply=document.getElementById('apply');
+  if(!('IntersectionObserver' in window)){bar.classList.add('on');return;}
+  var seen={hero:true,apply:false};
+  function update(){bar.classList.toggle('on',!(seen.hero||seen.apply));}
+  new IntersectionObserver(function(e){seen.hero=e[0].isIntersecting;update();}).observe(hero);
+  new IntersectionObserver(function(e){seen.apply=e[0].isIntersecting;update();},{threshold:.15}).observe(apply);
+})();
+</script>
+</body>
+</html>
